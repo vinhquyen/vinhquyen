@@ -1,5 +1,7 @@
 <img src="art/night.gif" width="100%" alt="At 3:07 AM, three AI agents celebrate a green build. The server catches fire. The cat sleeps through all 127 bugs.">
 
+<h1 align="center">Quyen Quach</h1>
+
 <p align="center"><strong>I write code. My AI agents write more. We both introduce bugs.</strong></p>
 
 ![Player 01 — HP 57%, energy 78%, caffeine max, sanity 14%, sleep 0%, API budget 3%](art/stats.svg)
