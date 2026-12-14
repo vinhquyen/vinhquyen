@@ -31,7 +31,6 @@
 - 🐳 **Whale Whisperer** — Got DeepSeek to debug Claude.
 - 💸 **Quota Speedrunner** — Hit the weekly limit on Monday.
 - 🔥 **Production Survivor** — Deployed on Friday. Still employed on Monday.
-- 🧙 **Necromancer** — Ran a 35B model with 8 GB of VRAM and a very patient CPU.
 - 🔒 **Sleep** — Requires all party members to stop generating code.
 
 ## Final boss · The contribution crawler
